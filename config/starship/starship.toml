@@ -1,0 +1,32 @@
+# ~/.config/starship.toml
+
+[deno]
+# This ensures it shows up for any .js or .json file
+detect_extensions = ['js', 'json', 'ts']
+detect_files = ['deno.json', 'deno.jsonc', 'package.json']
+# Custom symbol and color
+symbol = "🦕 "
+style = "bold cyan"
+format = "via [$symbol($version )]($style)"
+
+#execution time
+[cmd_duration] 
+disabled = true
+
+[git_branch]
+symbol = "🌿 "
+style = "bold green" # Changes 'main' from purple to green
+format = "on [$symbol$branch]($style) "
+
+[git_status]
+# The format for the status icons
+format = '( [\[$all_status$ahead_behind\]]($style) )'
+style = "bold red"
+
+# MacOS Emoji Symbols
+staged = '✅ '    # For "Added" (git add)
+modified = '📝 '  # For files you are currently editing
+untracked = '❓ ' # For new files not yet tracked
+deleted = '🗑️ '   # For deleted files
+renamed = '🚚 '   # For moved/renamed files
+stashed = '📦 '   # For stashed changes
